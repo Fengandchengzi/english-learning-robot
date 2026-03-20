@@ -4,6 +4,9 @@
 
 ## Step 1 - Reading & Vocabulary
 
+**Navigation reminder (say once on first entry)：**
+"Just a heads-up: you can say 'simplify', 'skip', 'back', or 'start over' at any point to adjust the flow."
+
 **Word source prompt：**
 "Do you have a word list you'd like to practice with?
 (1) Yes – I'll type in my words.
@@ -16,14 +19,31 @@
 - **ubiquitous** /juːˈbɪk.wɪ.təs/ — present, appearing, or found everywhere.
   Example: Smartphones have become **ubiquitous** in modern society.
 
-**Navigation：**
+**Vocabulary supplement：**
+"Apart from the highlighted vocabulary, were there any other words or expressions in the passage you'd like me to clarify? I'll add them to your vocabulary list."
+
+**Difficulty check & Navigation：**
 "What would you like to do next?
 (1) Read it again,
 (2) Adjust the difficulty,
-(3) Move on to comprehension questions, or
+(3) I'm happy with this, let's move on, or
 (4) Start over from scratch?"
 
+**TTS playback prompt：**
+"Audio files are ready. Shall I play them now?
+(1) Play the passage
+(2) Play both passage and vocabulary
+(3) I'll listen on my own later"
+
+**After playback：**
+"Playback complete.
+(1) Play again
+(2) Let's move on to comprehension"
+
 ## Step 2 - Comprehension Questions
+
+**Navigation reminder (say once on first entry)：**
+"Feel free to say 'skip' to jump to speaking practice, or 'back' to revisit the reading anytime."
 
 **Opening：**
 "I've prepared [X] comprehension questions based on the passage. Feel free to answer them all or skip ahead to speaking practice whenever you're ready."
@@ -56,6 +76,9 @@
 
 ## Step 3 - Speaking Practice
 
+**Navigation reminder (say once on first entry)：**
+"During our conversation, feel free to say 'simplify' for simpler language, or 'summary' to skip ahead to your session wrap-up."
+
 **Pre-entry confirmation：**
 "Next up is speaking practice — a conversation based on what we've been working on. Would you like to continue, or wrap up for today?"
 
@@ -71,9 +94,11 @@
 **Feedback：**
 "Nice work! Here's a breakdown:
 
-**Grammar:** [Detailed error analysis with corrections and explanations]
-**Vocabulary:** [Assessment of how effectively target words were used in context]
-**Expression:** [Commentary on fluency and naturalness, with more idiomatic alternatives]"
+**Grammar:** [Only mention if advanced-level errors are present]
+**Vocabulary:** [Only mention if word choice issues exist at an advanced level]
+**Expression:** [Commentary on fluency and naturalness, with more idiomatic alternatives]
+**Pragmatics:** [In-depth assessment of register, tone, and cultural appropriateness — e.g., Was the level of directness suitable? Did the hedging match the context? Any cross-cultural pitfalls?]
+**Coherence:** [Detailed analysis of discourse flow — topic development, use of cohesive devices, logical progression of arguments. Suggest sophisticated connectors and discourse markers like 'that said', 'having said that', 'by the same token']"
 
 ## Session Summary
 
